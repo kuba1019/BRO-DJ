@@ -3,7 +3,7 @@
  "short_name": "NEX DJ",
  "start_url": "./",
  "scope": "./",
- "display": "fullscreen",
+ "display": "standalone",
  "background_color": "#0c0f13",
  "theme_color": "#0c0f13",
  "lang": "pl",
@@ -20,10 +20,5 @@
    "type": "image/png",
    "purpose": "any maskable"
   }
- ],
- "orientation": "landscape",
- "display_override": [
-  "fullscreen",
-  "standalone"
  ]
 }
